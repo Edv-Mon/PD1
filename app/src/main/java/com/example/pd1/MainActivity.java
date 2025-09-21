@@ -28,4 +28,9 @@ public class MainActivity extends AppCompatActivity {
         TextView tvTextChange = findViewById(R.id.tvTextChange);
         tvTextChange.setText("ButtonClicked");
     }
+
+    public void onBtnChangeColorClick(View view) {
+        TextView tvTextChange = findViewById(R.id.tvTextChange);
+        tvTextChange.setTextColor(android.graphics.Color.RED);
+    }
 }
