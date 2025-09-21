@@ -1,5 +1,6 @@
 package com.example.pd1;
 
+import android.graphics.Color;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.TextView;
@@ -32,5 +33,10 @@ public class MainActivity extends AppCompatActivity {
     public void onBtnChangeColorClick(View view) {
         TextView tvTextChange = findViewById(R.id.tvTextChange);
         tvTextChange.setTextColor(android.graphics.Color.RED);
+    }
+
+    public void onBtnChangeBackgroundColorClick(View view) {
+        TextView tvTextChange = findViewById(R.id.tvTextChange);
+        tvTextChange.setBackgroundColor(Color.GREEN);
     }
 }

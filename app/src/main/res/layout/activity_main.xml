@@ -32,11 +32,22 @@
         android:id="@+id/btnChangeColor"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/change_color"
         android:onClick="onBtnChangeColorClick"
+        android:text="@string/change_color"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btnTextChange"
+        tools:ignore="OnClick" />
+
+    <Button
+        android:id="@+id/btnChangeBackgroundColor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cange background color"
+        android:onClick="onBtnChangeBackgroundColorClick"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnChangeColor"
         tools:ignore="OnClick" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
