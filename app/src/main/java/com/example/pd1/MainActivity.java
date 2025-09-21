@@ -40,4 +40,3 @@ public class MainActivity extends AppCompatActivity {
         tvTextChange.setBackgroundColor(Color.GREEN);
     }
 }
-//comment for revert
